@@ -1,17 +1,13 @@
 {
-  "name": "com.amplitude.unityplugin",
+  "name": "tech.geran.amplitude-unity-no-edm-and-dep",
   "version": "2.7.0",
-  "displayName": "Amplitude Unity SDK",
-  "description": "Amplitude Unity SDK 2.7.0 (Fundora UPM build, without bundled External Dependency Manager).",
-  "unity": "2021.3",
-  "unityRelease": "3f1",
-  "dependencies": {},
+  "displayName": "Amplitude Unity (No EDM)",
+  "description": "Amplitude Unity SDK 2.7.0 as a UPM package, without the bundled External Dependency Manager.",
+  "unity": "6.0",
   "keywords": [
     "Amplitude"
   ],
   "author": {
-    "name": "Amplitude",
-    "email": "contact@amplitude.com",
-    "url": "https://github.com/amplitude/unity-plugin/"
+    "name": "ManJav"
   }
 }

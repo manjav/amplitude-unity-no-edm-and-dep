@@ -1,0 +1,17 @@
+{
+  "name": "com.amplitude.unityplugin",
+  "version": "2.7.0",
+  "displayName": "Amplitude Unity SDK",
+  "description": "Amplitude Unity SDK 2.7.0 (Fundora UPM build, without bundled External Dependency Manager).",
+  "unity": "2021.3",
+  "unityRelease": "3f1",
+  "dependencies": {},
+  "keywords": [
+    "Amplitude"
+  ],
+  "author": {
+    "name": "Amplitude",
+    "email": "contact@amplitude.com",
+    "url": "https://github.com/amplitude/unity-plugin/"
+  }
+}
